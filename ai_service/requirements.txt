@@ -1,0 +1,51 @@
+annotated-doc @ file:///opt/miniconda3/conda-bld/annotated-doc_1763372655690/work
+annotated-types @ file:///opt/miniconda3/conda-bld/annotated-types_1761744949290/work
+anyio==4.12.1
+certifi @ file:///Users/ec2-user/croot/certifi_1767659143057/work/certifi
+click==8.3.1
+dnspython @ file:///opt/miniconda3/conda-bld/dnspython_1763718258016/work
+email-validator @ file:///opt/miniconda3/conda-bld/email-validator-meta_1758610113726/work
+fastapi @ file:///Users/ec2-user/croot/fastapi-split_1768401102887/work
+fastapi-cli @ file:///Users/ec2-user/croot/fastapi-cli_1768373424241/work
+h11 @ file:///opt/miniconda3/conda-bld/h11_1761931258823/work
+httpcore @ file:///private/var/folders/nz/j6p8yfhx1mv_0grj5xl4650h0000gp/T/abs_941yf7p5zt/croot/httpcore_1748526061031/work
+httptools @ file:///opt/miniconda3/conda-bld/httptools_1763634737515/work
+httpx @ file:///opt/miniconda3/conda-bld/httpx_1760447187686/work
+idna @ file:///opt/miniconda3/conda-bld/idna_1761912005426/work
+Jinja2 @ file:///private/var/folders/k1/30mswbxs7r1g6zwn8y4fyt500000gp/T/abs_2cnn4kenrm/croot/jinja2_1741710859444/work
+joblib==1.5.3
+markdown-it-py @ file:///Users/ec2-user/croot/markdown-it-py_1767001648374/work
+MarkupSafe @ file:///private/var/folders/nz/j6p8yfhx1mv_0grj5xl4650h0000gp/T/abs_1f_uj4vxik/croot/markupsafe_1738584045311/work
+mdurl @ file:///opt/miniconda3/conda-bld/mdurl_1758552175942/work
+numpy==2.4.2
+packaging @ file:///opt/miniconda3/conda-bld/packaging_1761049079023/work
+pandas==3.0.1
+pydantic==2.12.5
+pydantic-extra-types @ file:///Users/ec2-user/croot/pydantic-extra-types_1768308433779/work
+pydantic-settings @ file:///opt/miniconda3/conda-bld/pydantic-settings_1764165151428/work
+pydantic_core @ file:///opt/miniconda3/conda-bld/pydantic-core_1764009784214/work
+Pygments @ file:///opt/miniconda3/conda-bld/pygments_1762431584667/work
+python-dateutil==2.9.0.post0
+python-dotenv @ file:///Users/ec2-user/croot/python-dotenv_1768559692832/work
+python-multipart @ file:///Users/ec2-user/croot/python-multipart_1770212958085/work
+PyYAML @ file:///opt/miniconda3/conda-bld/pyyaml_1763465492884/work
+rich @ file:///opt/miniconda3/conda-bld/rich_1760375480293/work
+rich-toolkit @ file:///Users/ec2-user/croot/rich-toolkit_1768308504089/work
+scikit-learn==1.8.0
+scipy==1.17.1
+setuptools==80.10.2
+shellingham @ file:///opt/miniconda3/conda-bld/shellingham_1761912204150/work
+six==1.17.0
+sniffio @ file:///opt/miniconda3/conda-bld/sniffio_1764329150559/work
+starlette==0.50.0
+threadpoolctl==3.6.0
+typer==0.20.0
+typer-slim==0.20.0
+typing-inspection @ file:///opt/miniconda3/conda-bld/typing-inspection_1760614169744/work
+typing_extensions @ file:///private/var/folders/k1/30mswbxs7r1g6zwn8y4fyt500000gp/T/abs_dffmcwqo6o/croot/typing_extensions_1756281471323/work
+uvicorn==0.41.0
+uvloop @ file:///opt/miniconda3/conda-bld/uvloop_1762175502840/work
+watchfiles @ file:///Users/ec2-user/croot/watchfiles_1767984620300/work
+websockets @ file:///private/var/folders/k1/30mswbxs7r1g6zwn8y4fyt500000gp/T/abs_e0vmv5zsdp/croot/websockets_1751974426096/work
+wheel==0.46.3
+xgboost==3.2.0
